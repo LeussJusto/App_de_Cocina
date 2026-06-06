@@ -1,0 +1,38 @@
+/* src/styles/variables.css */
+:root {
+  /* Harmonious Warm Peruvian Color Palette from Colores.md */
+  --color-primary: #e05a36; /* Naranja Terracota / Ladrillo */
+  --color-primary-light: #f38a6a;
+  --color-primary-dark: #b83f1e;
+  --color-primary-rgb: 224, 90, 54;
+
+  --color-secondary: #78350f; /* Marrón Tierra Oscuro */
+  --color-secondary-light: #9d4f1c;
+
+  --color-accent-voice: #2a7b5f; /* Verde Oliva / Pino Suave */
+  --color-accent-voice-light: #4c9c7f;
+
+  /* Neutrals from Colores.md */
+  --bg-app: #f5f2eb; /* Beige Claro */
+  --bg-app-alt: #fdfbf7; /* Crema Suave */
+  --bg-card: #ffffff; /* Blanco Puro */
+  
+  --text-main: #2d2621; /* Marrón Chocolate Oscuro */
+  --text-muted: #1e293b; /* Gris Pizarra Oscuro */
+  --border-color: #e5e0d8; /* Soft Warm Border */
+
+  --shadow-sm: 0 4px 12px rgba(45, 38, 33, 0.04);
+  --shadow-md: 0 8px 20px rgba(45, 38, 33, 0.08);
+  --shadow-lg: 0 16px 32px rgba(45, 38, 33, 0.12);
+
+  --font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Spacing and Borders */
+  --border-radius-sm: 8px;
+  --border-radius-md: 16px;
+  --border-radius-lg: 24px;
+  --border-radius-round: 50%;
+
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-spring: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}

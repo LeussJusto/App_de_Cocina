@@ -1,0 +1,55 @@
+/* src/components/recipe/IngredientList/IngredientList.module.css */
+.section {
+  padding: 0 20px 24px;
+}
+
+.title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--text-main);
+  border-bottom: 1.5px solid var(--border-color);
+  padding-bottom: 6px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.4;
+}
+
+.bullet {
+  color: var(--color-primary-light);
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.name {
+  font-weight: 500;
+}
+
+.measure {
+  color: var(--color-primary-light);
+  font-weight: 700;
+}
+
+.notes {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-style: italic;
+  display: block;
+  width: 100%;
+}

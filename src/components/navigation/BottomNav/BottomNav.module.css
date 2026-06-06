@@ -1,0 +1,51 @@
+/* src/components/navigation/BottomNav/BottomNav.module.css */
+.nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 68px;
+  background: rgba(253, 251, 247, 0.94); /* Cream Suave with light opacity */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid #e5e0d8;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 100;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 -4px 16px rgba(45, 38, 33, 0.05);
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: #78350f; /* Earth Brown */
+  font-size: 0.8rem;
+  font-weight: 600;
+  height: 100%;
+  width: 80px;
+  transition: var(--transition-smooth);
+}
+
+.item:hover {
+  color: #e05a36; /* Orange Terracotta */
+}
+
+.active {
+  color: #e05a36; /* Orange Terracotta */
+  font-weight: 800;
+}
+
+.icon {
+  font-size: 1.4rem;
+  transition: var(--transition-spring);
+}
+
+.active .icon {
+  transform: scale(1.15) translateY(-2px);
+}

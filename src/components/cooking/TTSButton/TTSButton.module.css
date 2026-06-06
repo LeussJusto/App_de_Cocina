@@ -1,0 +1,38 @@
+/* src/components/cooking/TTSButton/TTSButton.module.css */
+.ttsBtn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-round);
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition-spring);
+  color: #ffffff;
+  font-size: 1.25rem;
+}
+
+.ttsBtn:hover {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--color-primary-light);
+}
+
+.speaking {
+  background: rgba(46, 204, 113, 0.15);
+  border-color: #2ecc71;
+  animation: pulseSpeech 1.5s infinite alternate;
+}
+
+@keyframes pulseSpeech {
+  from {
+    transform: scale(1);
+    box-shadow: 0 0 4px rgba(46, 204, 113, 0.2);
+  }
+  to {
+    transform: scale(1.1);
+    box-shadow: 0 0 16px rgba(46, 204, 113, 0.5);
+  }
+}

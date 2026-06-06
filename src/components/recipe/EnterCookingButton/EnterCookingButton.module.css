@@ -1,0 +1,45 @@
+/* src/components/recipe/EnterCookingButton/EnterCookingButton.module.css */
+.container {
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px 20px;
+  background: linear-gradient(to top, rgba(18, 18, 18, 1) 70%, rgba(18, 18, 18, 0));
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  max-width: 480px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.button {
+  background: linear-gradient(135deg, var(--color-primary-light), var(--color-primary));
+  color: #ffffff;
+  border-radius: var(--border-radius-md);
+  padding: 16px 32px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  box-shadow: 0 8px 24px rgba(211, 84, 0, 0.4);
+  cursor: pointer;
+  transition: var(--transition-spring);
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(211, 84, 0, 0.6);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+.icon {
+  font-size: 1.35rem;
+}

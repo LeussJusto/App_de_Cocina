@@ -1,0 +1,105 @@
+/* src/screens/SplashScreen/SplashScreen.module.css */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #fdfbf7 0%, #f5f2eb 100%);
+  color: #2d2621;
+  padding: 24px;
+  text-align: center;
+}
+
+.logoContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  animation: logoIntro 1.2s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  opacity: 0;
+}
+
+@keyframes logoIntro {
+  from {
+    transform: scale(0.5) translateY(20px);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+
+.logoImg {
+  width: 280px;
+  height: 280px;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 12px rgba(224, 90, 54, 0.15));
+  animation: floatIcon 3s ease-in-out infinite;
+}
+
+@keyframes floatIcon {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: #e05a36;
+  /* Warm Terracotta */
+  margin-top: 8px;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #78350f;
+  /* Warm Earth Brown */
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.loader {
+  margin-top: 48px;
+  width: 140px;
+  height: 6px;
+  background: #e5e0d8;
+  /* Soft darker beige tracker */
+  border-radius: var(--border-radius-round);
+  overflow: hidden;
+  position: relative;
+}
+
+.loaderBar {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 60%;
+  background: linear-gradient(90deg, #e05a36, #ff8162);
+  border-radius: var(--border-radius-round);
+  animation: loadingProgress 1.5s infinite ease-in-out;
+}
+
+@keyframes loadingProgress {
+  0% {
+    left: -60%;
+  }
+
+  100% {
+    left: 100%;
+  }
+}

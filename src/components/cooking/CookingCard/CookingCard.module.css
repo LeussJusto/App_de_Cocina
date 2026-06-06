@@ -1,0 +1,57 @@
+/* src/components/cooking/CookingCard/CookingCard.module.css */
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  flex-grow: 1;
+  padding: 24px 20px;
+  text-align: center;
+}
+
+.instructionCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: 32px 24px;
+  width: 100%;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-height: 280px;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.instruction {
+  font-size: clamp(20pt, 5vw, 24pt); /* Satisfies RNF-2.2 and scales properly */
+  font-weight: 600;
+  line-height: 1.5;
+  color: #ffffff;
+  margin: 0;
+}
+
+.tipBox {
+  padding: 14px 18px;
+  background: rgba(241, 196, 15, 0.08);
+  border: 1px dashed rgba(241, 196, 15, 0.3);
+  border-radius: var(--border-radius-md);
+  font-size: clamp(12pt, 3vw, 14pt);
+  color: var(--text-muted);
+  line-height: 1.4;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+}
+
+.tipTitle {
+  font-weight: 700;
+  color: #f1c40f;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

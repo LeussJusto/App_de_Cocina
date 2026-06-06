@@ -1,0 +1,54 @@
+/* src/components/catalog/SubcategoryList/SubcategoryList.module.css */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  box-shadow: var(--shadow-sm);
+}
+
+.item:hover {
+  background: rgba(255, 255, 255, 0.02);
+  border-color: var(--color-primary-light);
+  transform: translateX(4px);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.count {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.arrow {
+  color: var(--color-primary-light);
+  font-size: 1.2rem;
+  font-weight: bold;
+  transition: var(--transition-smooth);
+}
+
+.item:hover .arrow {
+  transform: translateX(4px);
+}

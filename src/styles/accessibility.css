@@ -1,0 +1,37 @@
+/* src/styles/accessibility.css */
+
+/* Screen reader only utility class */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+/* Keyboard focus ring styling (WCAG compliance) */
+*:focus-visible {
+  outline: 3px solid var(--color-primary-light);
+  outline-offset: 3px;
+}
+
+/* High Contrast Mode adaptations if requested by system settings */
+@media (prefers-contrast: high) {
+  :root {
+    --color-primary: #ff5e00;
+    --color-primary-light: #ff8533;
+    --color-primary-dark: #cc4b00;
+    --text-main: #ffffff;
+    --text-muted: #e0e0e0;
+    --bg-app: #000000;
+    --bg-card: #121212;
+    --border-color: #ffffff;
+  }
+  
+  *:focus-visible {
+    outline: 4px dashed #ffffff;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Cocina Peruana Offline",
+  "short_name": "CocinaPeru",
+  "description": "Aplicación Offline de Cocina Peruana con Control por Voz",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fcfcfc",
+  "theme_color": "#d35400",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}

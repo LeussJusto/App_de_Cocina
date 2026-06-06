@@ -1,0 +1,727 @@
+{
+  "countryId": "peru",
+  "countryName": "Perú",
+  "version": "1.0.0",
+  "categories": [
+    {
+      "categoryId": "criolla",
+      "categoryName": "Comida Criolla",
+      "categoryIcon": "🍲",
+      "description": "Platos tradicionales con el sabor y sazón criollo tradicional del Perú.",
+      "subcategories": [
+        {
+          "subcategoryId": "platos-de-fondo",
+          "subcategoryName": "Platos de Fondo",
+          "dishes": [
+            {
+              "dishId": "lomo-saltado",
+              "dishName": "Lomo Saltado",
+              "imagePath": "criolla/lomo-saltado.webp",
+              "prepTimeMinutes": 30,
+              "servings": 4,
+              "difficulty": "intermedio",
+              "tags": [
+                "popular",
+                "clasico",
+                "criolla"
+              ],
+              "ingredients": [
+                {
+                  "ingredientId": "ing-001",
+                  "name": "lomo fino de res",
+                  "quantity": 600,
+                  "unit": "gramos",
+                  "notes": "cortado en tiras de 1 cm"
+                },
+                {
+                  "ingredientId": "ing-002",
+                  "name": "cebolla morada",
+                  "quantity": 2,
+                  "unit": "unidades",
+                  "notes": "cortada en plumas gruesas"
+                },
+                {
+                  "ingredientId": "ing-003",
+                  "name": "tomate",
+                  "quantity": 2,
+                  "unit": "unidades",
+                  "notes": "pelado y en gajos"
+                },
+                {
+                  "ingredientId": "ing-004",
+                  "name": "ají amarillo",
+                  "quantity": 2,
+                  "unit": "unidades",
+                  "notes": "sin semillas, en tiras"
+                },
+                {
+                  "ingredientId": "ing-005",
+                  "name": "sillao (soya)",
+                  "quantity": 3,
+                  "unit": "cucharadas"
+                },
+                {
+                  "ingredientId": "ing-006",
+                  "name": "vinagre",
+                  "quantity": 2,
+                  "unit": "cucharadas"
+                },
+                {
+                  "ingredientId": "ing-007",
+                  "name": "culantro fresco",
+                  "quantity": 1,
+                  "unit": "atado",
+                  "notes": "solo las hojas, picado"
+                },
+                {
+                  "ingredientId": "ing-008",
+                  "name": "papas amarillas",
+                  "quantity": 500,
+                  "unit": "gramos",
+                  "notes": "peladas y fritas en bastones"
+                },
+                {
+                  "ingredientId": "ing-009",
+                  "name": "aceite vegetal",
+                  "quantity": 1,
+                  "unit": "chorro"
+                },
+                {
+                  "ingredientId": "ing-010",
+                  "name": "sal y pimienta",
+                  "quantity": 1,
+                  "unit": "pizca"
+                }
+              ],
+              "steps": [
+                {
+                  "stepId": 1,
+                  "instruction": "Sazona las tiras de lomo con sal, pimienta y la mitad del sillao. Deja reposar 10 minutos mientras preparas las verduras.",
+                  "durationMinutes": 10,
+                  "tip": "El lomo debe estar a temperatura ambiente para que selle mejor al wok."
+                },
+                {
+                  "stepId": 2,
+                  "instruction": "Calienta el aceite en un wok o sartén grande a fuego muy alto hasta que humee. Agrega el lomo en un solo golpe y sella 2 minutos sin mover para que tome color.",
+                  "durationMinutes": 2,
+                  "tip": "El fuego alto es clave. Si el fuego es bajo, el lomo se cocerá en vez de sellarse."
+                },
+                {
+                  "stepId": 3,
+                  "instruction": "Agrega la cebolla y el ají amarillo. Saltea moviendo constantemente durante 2 minutos hasta que la cebolla esté suave pero crujiente.",
+                  "durationMinutes": 2,
+                  "tip": null
+                },
+                {
+                  "stepId": 4,
+                  "instruction": "Incorpora el tomate, el resto del sillao y el vinagre. Saltea 1 minuto más. Ajusta sal al gusto.",
+                  "durationMinutes": 1,
+                  "tip": "El tomate debe quedar en gajos, no deshacerse."
+                },
+                {
+                  "stepId": 5,
+                  "instruction": "Retira del fuego, agrega las papas fritas calientes y el culantro picado. Mezcla con movimientos envolventes para no romper las papas.",
+                  "durationMinutes": null,
+                  "tip": null
+                },
+                {
+                  "stepId": 6,
+                  "instruction": "Sirve inmediatamente con arroz blanco graneado a un costado. El lomo saltado no espera.",
+                  "durationMinutes": null,
+                  "tip": "Puedes agregar un huevo frito encima si deseas."
+                }
+              ]
+            },
+            {
+              "dishId": "aji-de-gallina",
+              "dishName": "Ají de Gallina",
+              "imagePath": "criolla/aji-de-gallina.webp",
+              "prepTimeMinutes": 45,
+              "servings": 6,
+              "difficulty": "intermedio",
+              "tags": [
+                "popular",
+                "criolla"
+              ],
+              "ingredients": [
+                {
+                  "ingredientId": "ing-101",
+                  "name": "pechuga de pollo",
+                  "quantity": 1,
+                  "unit": "unidades",
+                  "notes": "sancochada y deshilachada"
+                },
+                {
+                  "ingredientId": "ing-102",
+                  "name": "ají amarillo licuado",
+                  "quantity": 5,
+                  "unit": "unidades"
+                },
+                {
+                  "ingredientId": "ing-103",
+                  "name": "pan de molde sin corteza",
+                  "quantity": 4,
+                  "unit": "rebanadas"
+                },
+                {
+                  "ingredientId": "ing-104",
+                  "name": "leche evaporada",
+                  "quantity": 200,
+                  "unit": "mililitros"
+                },
+                {
+                  "ingredientId": "ing-105",
+                  "name": "cebolla morada",
+                  "quantity": 1,
+                  "unit": "unidades",
+                  "notes": "picada fina"
+                },
+                {
+                  "ingredientId": "ing-106",
+                  "name": "dientes de ajo",
+                  "quantity": 2,
+                  "unit": "dientes",
+                  "notes": "molidos"
+                },
+                {
+                  "ingredientId": "ing-107",
+                  "name": "caldo de pollo",
+                  "quantity": 1,
+                  "unit": "tazas"
+                },
+                {
+                  "ingredientId": "ing-108",
+                  "name": "papas amarillas sancochadas",
+                  "quantity": 6,
+                  "unit": "unidades"
+                },
+                {
+                  "ingredientId": "ing-109",
+                  "name": "aceite, sal, pimienta y comino",
+                  "quantity": 1,
+                  "unit": "pizca"
+                }
+              ],
+              "steps": [
+                {
+                  "stepId": 1,
+                  "instruction": "Remoja el pan en la leche evaporada por unos minutos y licúalo hasta obtener una pasta suave.",
+                  "durationMinutes": 5,
+                  "tip": "Puedes agregar un chorrito de caldo si está muy espeso."
+                },
+                {
+                  "stepId": 2,
+                  "instruction": "En una olla mediana, calienta un chorro de aceite y dora la cebolla picada y el ajo molido a fuego medio.",
+                  "durationMinutes": 5,
+                  "tip": "Cocina hasta que la cebolla esté translúcida pero no quemada."
+                },
+                {
+                  "stepId": 3,
+                  "instruction": "Agrega el ají amarillo licuado y cocínalo por 5 minutos más hasta que se separe el aceite de la mezcla.",
+                  "durationMinutes": 5,
+                  "tip": "Mueve constantemente para evitar que se pegue."
+                },
+                {
+                  "stepId": 4,
+                  "instruction": "Añade el pan licuado y el caldo de pollo. Cocina a fuego lento moviendo hasta que tome cuerpo.",
+                  "durationMinutes": 8,
+                  "tip": "Si se seca muy rápido, añade más caldo de pollo."
+                },
+                {
+                  "stepId": 5,
+                  "instruction": "Incorpora la pechuga de pollo deshilachada, mezcla bien y cocina por 5 minutos más. Sazona con sal al gusto.",
+                  "durationMinutes": 5,
+                  "tip": "La textura debe ser cremosa."
+                },
+                {
+                  "stepId": 6,
+                  "instruction": "Sirve caliente sobre rodajas de papas amarillas sancochadas, acompañado de arroz blanco, huevo cocido y aceitunas negras.",
+                  "durationMinutes": null,
+                  "tip": "Tradicionalmente se decora con pecanas picadas encima."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subcategoryId": "entradas-frias",
+          "subcategoryName": "Entradas Frías",
+          "dishes": [
+            {
+              "dishId": "ceviche-clasico",
+              "dishName": "Ceviche Clásico",
+              "imagePath": "criolla/ceviche-clasico.webp",
+              "prepTimeMinutes": 20,
+              "servings": 4,
+              "difficulty": "facil",
+              "tags": [
+                "popular",
+                "fresco",
+                "marisco"
+              ],
+              "ingredients": [
+                {
+                  "ingredientId": "ing-201",
+                  "name": "filete de pescado blanco fresco (ej. lenguado o corvina)",
+                  "quantity": 800,
+                  "unit": "gramos",
+                  "notes": "cortado en cubos de 2 cm"
+                },
+                {
+                  "ingredientId": "ing-202",
+                  "name": "limón sutil",
+                  "quantity": 12,
+                  "unit": "unidades",
+                  "notes": "exprimidos a mano en el momento"
+                },
+                {
+                  "ingredientId": "ing-203",
+                  "name": "cebolla morada",
+                  "quantity": 1,
+                  "unit": "unidades",
+                  "notes": "cortada en juliana fina"
+                },
+                {
+                  "ingredientId": "ing-204",
+                  "name": "ají limo",
+                  "quantity": 2,
+                  "unit": "unidades",
+                  "notes": "picado finamente y en rodajas"
+                },
+                {
+                  "ingredientId": "ing-205",
+                  "name": "culantro fresco",
+                  "quantity": 1,
+                  "unit": "atado",
+                  "notes": "hojas picadas"
+                },
+                {
+                  "ingredientId": "ing-206",
+                  "name": "camote sancochado",
+                  "quantity": 2,
+                  "unit": "unidades",
+                  "notes": "en rodajas gruesas"
+                },
+                {
+                  "ingredientId": "ing-207",
+                  "name": "choclo desgranado sancochado",
+                  "quantity": 1,
+                  "unit": "unidades"
+                },
+                {
+                  "ingredientId": "ing-208",
+                  "name": "sal y sazonador",
+                  "quantity": 1,
+                  "unit": "pizca"
+                }
+              ],
+              "steps": [
+                {
+                  "stepId": 1,
+                  "instruction": "Coloca los cubos de pescado en un bol frío de vidrio o acero. Agrega sal y mezcla bien por 30 segundos.",
+                  "durationMinutes": 1,
+                  "tip": "La sal ayuda a que el pescado adquiera firmeza."
+                },
+                {
+                  "stepId": 2,
+                  "instruction": "Añade el ají limo y el culantro picado. Mezcla suavemente.",
+                  "durationMinutes": 1,
+                  "tip": "Frota un trozo de ají limo en las paredes del bol para aromatizar."
+                },
+                {
+                  "stepId": 3,
+                  "instruction": "Vierte el jugo de los limones exprimidos lentamente sobre el pescado. Remueve suavemente.",
+                  "durationMinutes": 1,
+                  "tip": "No exprimas los limones al máximo para evitar el sabor amargo de la cáscara."
+                },
+                {
+                  "stepId": 4,
+                  "instruction": "Deja reposar 2 minutos para que el pescado se curta ligeramente en el limón.",
+                  "durationMinutes": 2,
+                  "tip": "El ceviche peruano moderno se consume fresco, sin dejar recocinar el pescado."
+                },
+                {
+                  "stepId": 5,
+                  "instruction": "Agrega los cubos de hielo para mantener frío el ceviche y baja la acidez del limón. Añade la cebolla morada en juliana.",
+                  "durationMinutes": 1,
+                  "tip": "Retira el hielo antes de servir."
+                },
+                {
+                  "stepId": 6,
+                  "instruction": "Sirve de inmediato acompañado de rodajas de camote dulce y choclo sancochado desgranado.",
+                  "durationMinutes": null,
+                  "tip": "Sirve la leche de tigre generada en el fondo del plato."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "chifa",
+      "categoryName": "Fusión Chifa",
+      "categoryIcon": "🥢",
+      "description": "La deliciosa fusión de la comida china cantonesa y los ingredientes peruanos.",
+      "subcategories": [
+        {
+          "subcategoryId": "arroz-y-saltados",
+          "subcategoryName": "Arroz y Saltados",
+          "dishes": [
+            {
+              "dishId": "arroz-chaufa",
+              "dishName": "Arroz Chaufa de Pollo",
+              "imagePath": "chifa/arroz-chaufa.webp",
+              "prepTimeMinutes": 25,
+              "servings": 4,
+              "difficulty": "facil",
+              "tags": [
+                "popular",
+                "chifa"
+              ],
+              "ingredients": [
+                {
+                  "ingredientId": "ing-301",
+                  "name": "arroz blanco cocido (frío)",
+                  "quantity": 4,
+                  "unit": "tazas"
+                },
+                {
+                  "ingredientId": "ing-302",
+                  "name": "pechuga de pollo en cubos",
+                  "quantity": 400,
+                  "unit": "gramos"
+                },
+                {
+                  "ingredientId": "ing-303",
+                  "name": "cebolla de verdeo (cebollita china)",
+                  "quantity": 1,
+                  "unit": "atado",
+                  "notes": "picada (parte blanca y verde separada)"
+                },
+                {
+                  "ingredientId": "ing-304",
+                  "name": "huevos",
+                  "quantity": 3,
+                  "unit": "unidades",
+                  "notes": "batidos y hechos tortilla"
+                },
+                {
+                  "ingredientId": "ing-305",
+                  "name": "kion (jengibre) fresco",
+                  "quantity": 1,
+                  "unit": "cucharadita",
+                  "notes": "picado muy fino"
+                },
+                {
+                  "ingredientId": "ing-306",
+                  "name": "sillao oscuro (salsa de soya)",
+                  "quantity": 4,
+                  "unit": "cucharadas"
+                },
+                {
+                  "ingredientId": "ing-307",
+                  "name": "aceite de ajonjolí (sésamo)",
+                  "quantity": 1,
+                  "unit": "cucharadita"
+                },
+                {
+                  "ingredientId": "ing-308",
+                  "name": "aceite vegetal y sal",
+                  "quantity": 1,
+                  "unit": "chorro"
+                }
+              ],
+              "steps": [
+                {
+                  "stepId": 1,
+                  "instruction": "Prepara la tortilla con los huevos batidos en una sartén con un chorro de aceite. Córtala en cubos y reserva.",
+                  "durationMinutes": 5,
+                  "tip": "La tortilla no debe quedar muy seca."
+                },
+                {
+                  "stepId": 2,
+                  "instruction": "En el mismo wok o sartén grande a fuego muy alto, agrega aceite y saltea el pollo condimentado con sal hasta que esté dorado. Reserva.",
+                  "durationMinutes": 5,
+                  "tip": "Cocina por tandas si tu sartén es pequeña para evitar que bote jugo."
+                },
+                {
+                  "stepId": 3,
+                  "instruction": "Calienta otro chorro de aceite, agrega el kion y la parte blanca de la cebollita china. Saltea por 30 segundos hasta que aromatice.",
+                  "durationMinutes": 1,
+                  "tip": "Cuidado con quemar el kion."
+                },
+                {
+                  "stepId": 4,
+                  "instruction": "Agrega el arroz frío. Con una paleta, rompe los bloques de arroz y saltea a fuego alto constantemente por 3 minutos.",
+                  "durationMinutes": 3,
+                  "tip": "El arroz debe sonar como si estuviera saltando en la sartén."
+                },
+                {
+                  "stepId": 5,
+                  "instruction": "Incorpora el pollo, la tortilla de huevo, el sillao y el aceite de ajonjolí. Mezcla y saltea por 2 minutos más.",
+                  "durationMinutes": 2,
+                  "tip": "Regula la cantidad de sillao según el color deseado del arroz."
+                },
+                {
+                  "stepId": 6,
+                  "instruction": "Retira del fuego y añade la parte verde de la cebollita china. Mezcla y sirve caliente.",
+                  "durationMinutes": null,
+                  "tip": "Puedes servirlo junto con wantán frito."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "sierra",
+      "categoryName": "Cocina Andina",
+      "categoryIcon": "⛰️",
+      "description": "Sabores profundos y técnicas ancestrales del corazón de los Andes peruanos.",
+      "subcategories": [
+        {
+          "subcategoryId": "platos-andinos",
+          "subcategoryName": "Platos Andinos",
+          "dishes": [
+            {
+              "dishId": "pachamanca",
+              "dishName": "Pachamanca a la Olla",
+              "imagePath": "sierra/pachamanca.webp",
+              "prepTimeMinutes": 120,
+              "servings": 6,
+              "difficulty": "avanzado",
+              "tags": [
+                "ancestral",
+                "sierra",
+                "tradicional"
+              ],
+              "ingredients": [
+                {
+                  "ingredientId": "ing-401",
+                  "name": "carne de cerdo, pollo y res",
+                  "quantity": 1.5,
+                  "unit": "kilogramos",
+                  "notes": "surtido en trozos grandes"
+                },
+                {
+                  "ingredientId": "ing-402",
+                  "name": "chincho y huacatay frescos",
+                  "quantity": 1,
+                  "unit": "atado",
+                  "notes": "licuados con un poco de agua"
+                },
+                {
+                  "ingredientId": "ing-403",
+                  "name": "ají panca licuado",
+                  "quantity": 4,
+                  "unit": "cucharadas"
+                },
+                {
+                  "ingredientId": "ing-404",
+                  "name": "chicha de jora (o cerveza rubia)",
+                  "quantity": 1,
+                  "unit": "tazas"
+                },
+                {
+                  "ingredientId": "ing-405",
+                  "name": "papas nativas lavadas",
+                  "quantity": 6,
+                  "unit": "unidades"
+                },
+                {
+                  "ingredientId": "ing-406",
+                  "name": "camotes medianos",
+                  "quantity": 3,
+                  "unit": "unidades"
+                },
+                {
+                  "ingredientId": "ing-407",
+                  "name": "choclos partidos en rodajas",
+                  "quantity": 2,
+                  "unit": "unidades"
+                },
+                {
+                  "ingredientId": "ing-408",
+                  "name": "habas con su vaina",
+                  "quantity": 300,
+                  "unit": "gramos"
+                },
+                {
+                  "ingredientId": "ing-409",
+                  "name": "sal, pimienta, comino y orégano",
+                  "quantity": 1,
+                  "unit": "pizca"
+                },
+                {
+                  "ingredientId": "ing-410",
+                  "name": "pancas de choclo",
+                  "quantity": 8,
+                  "unit": "unidades",
+                  "notes": "para cubrir la olla"
+                }
+              ],
+              "steps": [
+                {
+                  "stepId": 1,
+                  "instruction": "Licúa las hojas de huacatay y chincho con ají panca, ajo, sal, pimienta, comino, orégano y chicha de jora. Marina las carnes en esta mezcla por toda la noche.",
+                  "durationMinutes": 60,
+                  "tip": "La marinación larga es indispensable para impregnar los sabores andinos en la carne."
+                },
+                {
+                  "stepId": 2,
+                  "instruction": "En una olla grande, haz una cama en el fondo usando pancas de choclo limpias.",
+                  "durationMinutes": 5,
+                  "tip": "Esto evita que los alimentos se quemen o peguen a la base."
+                },
+                {
+                  "stepId": 3,
+                  "instruction": "Coloca las carnes marinadas sobre las pancas de choclo. Añade el jugo restante de la marinación.",
+                  "durationMinutes": 5,
+                  "tip": "Pon las carnes que toman más tiempo en cocerse en la base."
+                },
+                {
+                  "stepId": 4,
+                  "instruction": "Agrega las papas, los camotes, el choclo y finalmente las habas encima de las carnes.",
+                  "durationMinutes": 5,
+                  "tip": "Organiza los ingredientes ordenadamente."
+                },
+                {
+                  "stepId": 5,
+                  "instruction": "Cubre por completo todo con más pancas de choclo y ponle la tapa de la olla bien sellada (puedes poner un paño limpio encima). Cocina a fuego bajo durante 1 hora y 15 minutos.",
+                  "durationMinutes": 75,
+                  "tip": "No abras la olla durante la cocción para que no escape el vapor."
+                },
+                {
+                  "stepId": 6,
+                  "instruction": "Sirve la pachamanca caliente en platos amplios, distribuyendo una porción de cada carne y sus tubérculos. Acompaña con ají de huacatay.",
+                  "durationMinutes": null,
+                  "tip": "Se disfruta tradicionalmente con las manos."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "selva",
+      "categoryName": "Cocina Amazónica",
+      "categoryIcon": "🌿",
+      "description": "Ingredientes exóticos y sabores vibrantes envueltos en la magia de la Amazonía peruana.",
+      "subcategories": [
+        {
+          "subcategoryId": "platos-amazonicos",
+          "subcategoryName": "Platos Amazónicos",
+          "dishes": [
+            {
+              "dishId": "juane",
+              "dishName": "Juane de Gallina",
+              "imagePath": "selva/juane.webp",
+              "prepTimeMinutes": 90,
+              "servings": 4,
+              "difficulty": "avanzado",
+              "tags": [
+                "selva",
+                "tradicional",
+                "exotico"
+              ],
+              "ingredients": [
+                {
+                  "ingredientId": "ing-501",
+                  "name": "presas de gallina",
+                  "quantity": 4,
+                  "unit": "unidades"
+                },
+                {
+                  "ingredientId": "ing-502",
+                  "name": "arroz corriente",
+                  "quantity": 4,
+                  "unit": "tazas"
+                },
+                {
+                  "ingredientId": "ing-503",
+                  "name": "hojas de bijao",
+                  "quantity": 8,
+                  "unit": "unidades",
+                  "notes": "amortiguadas al fuego"
+                },
+                {
+                  "ingredientId": "ing-504",
+                  "name": "manteca de cerdo",
+                  "quantity": 2,
+                  "unit": "cucharadas"
+                },
+                {
+                  "ingredientId": "ing-505",
+                  "name": "palillo (cúrcuma peruana)",
+                  "quantity": 1,
+                  "unit": "cucharadita"
+                },
+                {
+                  "ingredientId": "ing-506",
+                  "name": "huevos frescos",
+                  "quantity": 4,
+                  "unit": "unidades",
+                  "notes": "y 4 huevos duros enteros"
+                },
+                {
+                  "ingredientId": "ing-507",
+                  "name": "ajo molido y cebolla picada",
+                  "quantity": 1,
+                  "unit": "pizca"
+                },
+                {
+                  "ingredientId": "ing-508",
+                  "name": "soga de plátano o pabilo",
+                  "quantity": 4,
+                  "unit": "unidades",
+                  "notes": "para amarrar"
+                }
+              ],
+              "steps": [
+                {
+                  "stepId": 1,
+                  "instruction": "Sazona la gallina y haz un aderezo con manteca de cerdo, cebolla, ajo molido y palillo en una olla. Sella las presas y cocínalas con agua hasta que estén tiernas.",
+                  "durationMinutes": 40,
+                  "tip": "El caldo de gallina resultante se usará para cocinar el arroz."
+                },
+                {
+                  "stepId": 2,
+                  "instruction": "Cocina el arroz en el caldo de gallina sobrante hasta que quede graneado. Deja enfriar por completo.",
+                  "durationMinutes": 20,
+                  "tip": "El arroz debe estar frío antes de mezclarlo con los huevos batidos."
+                },
+                {
+                  "stepId": 3,
+                  "instruction": "Mezcla el arroz frío con los 4 huevos batidos hasta obtener una masa uniforme y húmeda.",
+                  "durationMinutes": 5,
+                  "tip": "Esto dará consistencia al juane cuando se hierva."
+                },
+                {
+                  "stepId": 4,
+                  "instruction": "Pasa las hojas de bijao rápidamente sobre el fuego para ablandarlas y evitar que se rompan al doblar.",
+                  "durationMinutes": 5,
+                  "tip": "El bijao aporta un aroma ahumado característico al juane."
+                },
+                {
+                  "stepId": 5,
+                  "instruction": "Arma el juane: coloca dos hojas de bijao en cruz, pon una porción de arroz, una presa de gallina, un huevo duro entero, y cubre con más arroz. Envuelve dando forma de bola y amarra bien con el pabilo en la parte superior.",
+                  "durationMinutes": 15,
+                  "tip": "Asegúrate de que quede hermético para que no entre agua."
+                },
+                {
+                  "stepId": 6,
+                  "instruction": "Hierve los juanes envueltos en una olla grande con agua por 30 minutos. Retira, escurre y deja enfriar un poco antes de desenvolver y servir con patacones.",
+                  "durationMinutes": 30,
+                  "tip": "Se sirve tradicionalmente con ají de cocona."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
